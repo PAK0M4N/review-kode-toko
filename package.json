@@ -1,0 +1,17 @@
+{
+  "name": "review-kode-toko",
+  "version": "1.0.0",
+  "description": "Tugas Standarisasi Coding Pertemuan 14: review proyek kode, self-review, dan refactoring",
+  "scripts": {
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "node --test"
+  },
+  "author": "Achmad Kevin Arisandi",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3"
+  }
+}
