@@ -6,3 +6,5 @@ function isOrderValid(order) {
   );
   return orderTotal > 0;
 }
+
+module.exports = { isOrderValid };

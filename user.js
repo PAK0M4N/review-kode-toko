@@ -9,3 +9,5 @@ const registeredUsers = [];
 function getRegisteredUsers() {
   return registeredUsers;
 }
+
+module.exports = { calculateTotalPrice, getRegisteredUsers };
