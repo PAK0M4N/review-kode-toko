@@ -1,0 +1,24 @@
+$ npx eslint .
+
+
+review-kode-toko/order.js
+  2:10   error    'chk' is defined but never used                no-unused-vars
+  2:21   error    Identifier 'order_total' is not in camel case  camelcase
+  2:69   error    Identifier 'order_total' is not in camel case  camelcase
+  2:115  warning  Unexpected console statement                   no-console
+  2:147  error    Identifier 'order_total' is not in camel case  camelcase
+
+review-kode-toko/user.js
+  2:10  error    'p' is defined but never used                  no-unused-vars
+  2:35  warning  Unexpected console statement                   no-console
+  3:14  error    'PASSWORD' is assigned a value but never used  no-unused-vars
+  4:10  error    'getData' is defined but never used            no-unused-vars
+
+✖ 9 problems (7 errors, 2 warnings)
+
+
+$ npx prettier --check .
+Checking formatting...
+[warn] order.js
+[warn] user.js
+[warn] Code style issues found in 2 files. Run Prettier with --write to fix.

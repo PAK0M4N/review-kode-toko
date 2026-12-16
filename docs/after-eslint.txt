@@ -1,0 +1,11 @@
+$ npx eslint .
+(exit code: 0)
+
+$ npx prettier --check .
+Checking formatting...
+All matched files use Prettier code style!
+
+$ npm test
+# tests 5
+# pass 5
+# fail 0

@@ -1,4 +1,5 @@
 // user.js
+
 /**
  * Menghitung total harga berdasarkan kuantitas dan harga satuan.
  * @param {number} quantity - Jumlah item (harus > 0)
@@ -11,7 +12,9 @@ function calculateTotalPrice(quantity, unitPrice) {
   }
   return quantity * unitPrice;
 }
+
 const registeredUsers = [];
+
 /**
  * Mengambil daftar pengguna terdaftar.
  * @returns {Array} Daftar pengguna

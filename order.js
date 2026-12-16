@@ -1,4 +1,5 @@
 // order.js
+
 /**
  * Memeriksa apakah pesanan valid (total harga lebih dari 0).
  * @param {{items: Array<{price: number, qty: number}>}} order - Data pesanan
