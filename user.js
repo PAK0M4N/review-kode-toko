@@ -6,7 +6,6 @@ function calculateTotalPrice(quantity, unitPrice) {
     return quantity * unitPrice;
 }
 const registeredUsers = [];
-var PASSWORD="admin123";
 function getRegisteredUsers() {
     return registeredUsers;
 }
