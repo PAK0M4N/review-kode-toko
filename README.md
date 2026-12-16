@@ -32,7 +32,7 @@ review-kode-toko/
 Prasyarat: Node.js 20 atau lebih baru dan Git.
 
 ```bash
-git clone https://github.com/<username>/review-kode-toko.git
+git clone https://github.com/PAK0M4N/review-kode-toko.git
 cd review-kode-toko
 npm install
 cp .env.example .env        # isi DB_PASSWORD

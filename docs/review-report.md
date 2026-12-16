@@ -7,7 +7,7 @@ Self-review proyek `review-kode-toko` | Achmad Kevin Arisandi (E41250212) | Stan
 | Item          | Keterangan                                                      |
 | ------------- | --------------------------------------------------------------- |
 | Nama proyek   | review-kode-toko                                                |
-| Repository    | https://github.com/<username>/review-kode-toko                  |
+| Repository    | https://github.com/PAK0M4N/review-kode-toko                  |
 | Bahasa        | JavaScript (Node.js)                                            |
 | File direview | `user.js` (4 baris) dan `order.js` (2 baris) pada branch `main` |
 
